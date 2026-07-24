@@ -14,7 +14,7 @@ const allowedOrigins = [
   'http://localhost:5173', // Puerto por defecto de Vite (Frontend)
   'http://localhost:3000', // Puerto alternativo común
   'http://localhost:4000',
-  'https://front-todo-nu.vercel.app/'  
+  'https://front-todo-nu.vercel.app'  
 ];
 
 app.use(cors({
